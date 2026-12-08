@@ -27,3 +27,28 @@
 :root[data-page="home"] #homeLinks{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:7px!important}
 :root[data-page="home"] #homeLinks button:nth-child(-n+3){min-width:0;min-height:150px!important;font-size:clamp(11px,3vw,15px)!important;overflow-wrap:anywhere;padding:8px 3px!important}
 .topbar{padding:4px 0!important;gap:6px!important}.topbar button{padding:6px 9px!important}.topbar select{max-width:108px;font-size:14px!important}.topbar .brand{font-size:16px!important;letter-spacing:.04em}
+
+/* NeuroZen identity and consistent layout */
+.topbar{display:grid!important;grid-template-columns:minmax(0,1fr) auto auto auto;align-items:center;gap:6px!important;border-radius:0 0 14px 14px;padding:8px 6px!important;box-shadow:0 5px 18px #0002}
+.topbar .brand{display:flex;align-items:center;gap:5px;white-space:nowrap;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(16px,4.8vw,24px)!important;font-weight:700;letter-spacing:0!important}
+.nz-mark{width:29px;height:29px;flex:none;color:var(--accent)}
+.topbar button,.topbar select{margin:0!important;min-height:42px;padding:6px 8px!important;font-size:14px!important}
+#navPanel{top:60px;padding:8px!important;border-color:var(--line);border-radius:14px}
+#navPanel button{min-height:44px;margin:3px 0;padding:9px 12px;font-size:15px}
+:root[data-page="home"] body{background-image:none!important}
+#zenLandscape{margin:12px 0 0!important;border-radius:18px 18px 0 0!important;box-shadow:none}
+:root[data-page="home"] .hero{margin:0 0 16px!important;border-radius:0 0 18px 18px!important;border-top:0!important;padding:16px!important}
+#zenGreeting{margin:0!important;padding:12px 5px;background:var(--surface);font-size:18px}
+.hero h1{display:flex;justify-content:center;align-items:center;gap:10px;font-weight:600}
+.hero h1 .nz-mark{width:48px;height:48px;color:#e9c38b}
+.hero p{font-size:14px;line-height:1.5}
+#dailyWisdom{padding:20px 16px!important;margin:16px 0!important}
+#wisdomTitle{font-size:28px!important}#wisdomQuote{font-size:clamp(16px,4.5vw,19px)!important;line-height:1.7!important}
+#homeLinks button:nth-child(-n+3){align-items:flex-end;justify-content:center;text-align:center;line-height:1.3;min-height:155px!important;font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:clamp(13px,3.6vw,17px)!important}
+#menu{gap:10px!important;grid-auto-rows:1fr}
+#menu button{min-width:0;min-height:140px!important;padding:13px!important;justify-content:flex-start!important;gap:10px!important;font-size:16px!important;font-weight:600!important;line-height:1.4!important}
+#menu button::before{width:44px;height:44px;flex:none;white-space:nowrap;font-size:20px;overflow:hidden}
+#menu button:nth-child(4)::before{font-size:15px;letter-spacing:-1px}
+#menu button:nth-child(5){grid-column:1/-1;min-height:105px!important}
+.sharebar button{min-width:0;line-height:1.4}
+@media(max-width:360px){.topbar .nz-mark{width:22px;height:22px}.topbar{gap:3px!important}.topbar button,.topbar select{padding:5px!important;font-size:12px!important}}
