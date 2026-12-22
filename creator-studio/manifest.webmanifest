@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "NeuroZen Creator Studio",
+  "short_name": "Creator Studio",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#21182e",
+  "theme_color": "#21182e",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
