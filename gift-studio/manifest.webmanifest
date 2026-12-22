@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "NeuroZen Gift Studio",
+  "short_name": "Gift Studio",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171625",
+  "theme_color": "#21182e",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
